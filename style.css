@@ -8,6 +8,11 @@
     --border-color: #000000;
 }
 
+/* 文字サイズの基準（16px → 18px）。rem指定の文字がすべて同じ比率で大きくなる */
+html {
+    font-size: 112.5%;
+}
+
 body {
     font-family: 'Noto Sans JP', sans-serif;
     margin: 0;
