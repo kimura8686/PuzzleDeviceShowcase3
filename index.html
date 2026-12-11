@@ -27,8 +27,8 @@
 
             <div class="header-event-info">
                 <div class="event-date">
-                    2027.02.19 FRI
-                    <span class="date-sub">&amp; 02.20 SAT</span>
+                    <span class="date-line">2027.2.19 FRI</span>
+                    <span class="date-line"><span class="date-year" aria-hidden="true">2027.</span>2.20 SAT</span>
                 </div>
                 <div class="location-info">
                     10:00 - 14:00<br>
@@ -37,6 +37,7 @@
                 <div class="organizer">
                     主催：明治大学 総合数理学部 橋本直研究室
                 </div>
+                <a href="#registration" class="header-regist-note">ご来場には事前の参加登録が必要です →</a>
             </div>
         </div>
         <div class="header-right" role="img" aria-label="謎解き装置を調べる2人の探偵のイラスト">
@@ -100,6 +101,27 @@
                     <hr>
 
                     <p class="event-text-line">
+                        <span class="label">当日について</span>
+                    </p>
+                    <div class="howto">
+                        <div class="howto-item">
+                            <h4 class="howto-title">作品展示（体験・見学）</h4>
+                            <p>会場に2つの作品を展示します。作品のそばには制作した学生がおり、遊び方をご案内します。</p>
+                            <ul class="howto-list">
+                                <li><strong>体験</strong>：実際に作品に触れて、謎解きに挑戦していただけます。</li>
+                                <li><strong>観覧</strong>：遊ばずに、作品や他の方のプレイの様子を見たり、制作者の話を聞いたりすることもできます。</li>
+                            </ul>
+                            <p class="howto-note">体験と見学は、同じ時間・同じ場所で行います。「体験の時間」が別途設けられているわけではありません。展示時間中にご自由に体験、見学をお楽しみいただけます。</p>
+                        </div>
+                        <div class="howto-item">
+                            <h4 class="howto-title">作品プレゼンテーション・講評（2/19のみ）</h4>
+                            <p>制作チームが、制作過程や仕掛けについて発表します。</p>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <p class="event-text-line">
                         <span class="label">タイムテーブル</span>
                     </p>
                     <table class="timetable">
@@ -108,11 +130,11 @@
                         </tr>
                         <tr>
                             <td class="time">10:00 – 12:00</td>
-                            <td>デモ展示</td>
+                            <td>作品展示（体験・見学）</td>
                         </tr>
-                        <tr>
+                        <tr class="break-row">
                             <td class="time">12:00 – 13:00</td>
-                            <td>休憩時間</td>
+                            <td>休憩時間（展示はお休みです）</td>
                         </tr>
                         <tr>
                             <td class="time">13:00 – 14:00</td>
@@ -123,26 +145,30 @@
                         </tr>
                         <tr>
                             <td class="time">10:00 – 12:00</td>
-                            <td>デモ展示</td>
+                            <td>作品展示（体験・見学）</td>
                         </tr>
-                        <tr>
+                        <tr class="break-row">
                             <td class="time">12:00 – 13:00</td>
-                            <td>休憩時間</td>
+                            <td>休憩時間（展示はお休みです）</td>
                         </tr>
                         <tr>
                             <td class="time">13:00 – 14:00</td>
-                            <td>デモ展示</td>
+                            <td>作品展示（体験・見学）</td>
                         </tr>
                     </table>
                     <p class="timetable-notes">
-                        ※ 両日とも、12:00〜13:00の休憩時間中は、デモ展示をご体験いただけません。<br>
-                        ※ デモ展示の内容は、両日ともすべての時間帯で共通です。<br>
+                        ※ 両日とも、12:00〜13:00の休憩時間中は、作品の体験・見学はできません。<br>
+                        ※ 展示している作品は、両日ともすべての時間帯で同じです。<br>
                         ※ 2/20（土）は作品プレゼンテーション・講評は行いません。
                     </p>
                 </div>
-                <p class="regist">体験あるいは観覧をご希望の方は、以下のリンクから事前に参加登録をお願いします。</p>
-                <!-- TODO: Peatix等の参加登録URL -->
-                <a href="#" class="registration-btn">体験・観覧の参加登録はこちら</a>
+                <div id="registration" class="regist-box">
+                    <h3 class="regist-title">参加登録（事前登録制）</h3>
+                    <p class="regist-lead">ご来場には、<strong>事前の参加登録が必要</strong>です。</p>
+                    <p class="regist">作品を体験する方も、見学だけの方も、以下のリンクから参加登録をお願いします。</p>
+                    <!-- TODO: Peatix等の参加登録URL -->
+                    <a href="#" class="registration-btn">参加登録はこちら</a>
+                </div>
             </div>
         </section>
 
@@ -203,40 +229,11 @@
             </div>
         </section>
 
-        <section id="lab" class="lab-section">
-            <div class="container">
-                <h2>研究室紹介</h2>
-                <div class="lab-intro">
-                    <h3 class="lab-name">明治大学 橋本研究室</h3>
-                    <p class="lab-affiliation">明治大学 総合数理学部 先端メディアサイエンス学科</p>
-                    <p class="lab-link">研究室のホームページ：<a href="http://kougaku-lab.org" target="_blank">http://kougaku-lab.org</a></p>
-
-                    <h4 class="lab-heading">研究内容</h4>
-                    <p>
-                        橋本研究室はヒューマン・コンピュータ・インタラクション（Human Computer Interaction: HCI）の研究室です。実世界を拡張するインタフェースを開発し、人間に新たな体験をもたらす方法を探究します。現在、以下のようなテーマに取り組んでいます。
-                    </p>
-                    <ul class="lab-list">
-                        <li>「見る」ことのインタフェース</li>
-                        <li>身体や現実感をHackするインタフェース</li>
-                        <li>エンタテインメントのしくみデザイン</li>
-                    </ul>
-
-                    <h4 class="lab-heading">プロジェクト例</h4>
-                    <ul class="lab-list">
-                        <li>Behind the Photo: フレームの外側を見せるフォトメディア</li>
-                        <li>HappyMouth: マスク型デバイスによる対面コミュニケーション能力の拡張</li>
-                        <li>他者の観察行動を可視化するARインタフェース</li>
-                        <li>腰背部へのせん断力提示による歩行誘導に関する一検討</li>
-                        <li>Luminous DJ: 操作情報を投影するDJインタフェースの提案</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
 
         <section id="contact" class="contact-section">
             <div class="container">
                 <h2>お問い合わせ</h2>
-                <p>主催：明治大学 総合数理学部 先端メディアサイエンス学科 橋本研究室</p>
+                <p>主催：<a href="http://kougaku-lab.org" target="_blank">明治大学 総合数理学部 先端メディアサイエンス学科 橋本研究室</a></p>
                 <p>問い合わせ： kougaku.lab [at] gmail.com</p>
                 <p>質問や相談がある方は、GmailまたはX(旧Twitter)のDMから、気軽にお問い合わせください！</p>
                 <p style="margin-top: 30px;">
